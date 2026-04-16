@@ -1,0 +1,10 @@
+{
+    "schedule_time": "18:00",
+    "work_directories": [
+        "/home/akib/projects/projectA",
+        "/home/akib/projects/projectB"
+    ],
+    "report_save_location": "/home/akib/reports",
+    "claude_code_path": "/usr/bin/claude",
+    "agent_prompt_file": "agent_prompt.md"
+}

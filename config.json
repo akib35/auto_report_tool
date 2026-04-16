@@ -1,0 +1,9 @@
+{
+    "schedule_time": "18:00",
+    "work_directories": [
+        "/home/akib/projects/projectA",
+        "/home/akib/projects/projectB"
+    ],
+    "report_save_location": "/home/akib/reports",
+    "github_tokens": {}
+}
